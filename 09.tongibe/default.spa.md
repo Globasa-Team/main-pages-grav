@@ -5,26 +5,33 @@ published: true
 
 # Cómo contribuir
 
-Cualquiera puede contribuir de diversas maneras para apoyar el desarrollo de la comunidad del Globasa.
+Puedes contribuir de diversas maneras para apoyar el desarrollo del Globasa y el crecimiento de su comunidad.
 
-* Principiantes: Aprenda y utilice el Globasa en los distintos foros, pero de preferencia espere hasta desarrollar sus capacidades antes de crear y publicar contenido en Globasa. 
-	* [Reddit](https://www.reddit.com/r/Globasa/)
-	* [Telegram](https://t.me/+D4HjZQpQqXZ1vLMS)/[Servidor de la comunidad _auxlang_ en Discord](https://discord.gg/tyYHheM)
-	* [Servidor de Globasa en Discord](https://discord.gg/JCaqAvapGR)
-	* [Facebook](https://www.facebook.com/groups/438894989997591)
-	* [Twitter](https://twitter.com/hashtag/Globasa)  
-	* [YouTube](https://www.youtube.com/results?search_query=globasa)
+_Independientemente de tu nivel de dominio del Globasa, no dudes en [contactarnos](https://www.globasa.net/eng/pimpan-swal/kontato) si deseas colaborar como voluntario en la siguiente tarea:_
 
-* Hablantes a nivel intermedio y avanzado: Desarrolle contenido en Globasa.
-	* traducir o escribir textos originales
-	* crear memes
-	* escribir o editar [artículos de Wiki](https://globasa.miraheze.org/wiki/Cuyo_Sayfa)
-	* crear [videos de YouTube](https://www.youtube.com/results?search_query=globasa)
+* brindar [asistencia técnica](https://www.reddit.com/r/Globasa/comments/11m6z37/globasa_website_volunteers/) con el desarrollo del tema visual del sitio web o la administración del sistema de gestión de contenidos (CMS)
 
-* [Contáctese con nosotros](https://www.globasa.net/spa/pimpan-swal/kontato) si desea donar su tiempo como voluntario para:
-	* traducir el sitio web de Globasa a su idioma mediante revisiones. Actualmente estamos trabajando en la traducción al **Esperanto** y necesitamos más voluntarios.
-	* continuar el desarrollo léxico del Globasa: [palabras raíz](https://www.globasa.net/spa/pimpan-swal/proceso-fe-lexijeni) y palabras derivadas.
-	* proporcionar [asistencia técnica](https://www.reddit.com/r/Globasa/comments/11m6z37/globasa_website_volunteers/) con el desarrollo del sitio web o la administración de CMS.
+_Conoce nuestra comunidad y comienza a aprender y usar el Globasa:_
 
-* Financiar gastos de mantenimiento y proyectos a través de:
- 	* [Paypal](https://www.paypal.com/paypalme/globayen)
+* Familiarízate con el [estado actual de desarrollo del Globasa](https://www.reddit.com/r/Globasa/comments/1ogy1gx/inquiries_about_further_grammar_details_or_how_do/).
+* Aprende y practica el Globasa en los distintos foros participando en conversaciones sobre diversos temas.
+    * [Reddit](https://www.reddit.com/r/Globasa/)
+    * [Servidor de Discord de Globasa](https://discord.gg/JCaqAvapGR)
+    * [Bluesky](https://bsky.app/profile/modestutopian.art/feed/aaapjfpuqwqmi)
+    * [YouTube](https://www.youtube.com/results?search_query=globasa)
+
+_Propón nuevas palabras y desarrolla contenido:_
+
+* Estudia el [Proceso de propuesta de palabras](https://www.globasa.net/eng/max/proceso-fe-lexijeni) y la [Metodología para el desarrollo léxico](https://www.globasa.net/eng/max/metode-fe-lexiseleti) antes de proponer nuevas palabras raíz en el subreddit de Globasa.
+* Propón palabras derivadas en el servidor de Discord de Globasa.
+* Crea memes.
+* Crea diseños para productos promocionales, asegurándote de que hablantes avanzados o fluidos revisen los textos.
+* Escribe o edita [artículos de la wiki](https://globasa.miraheze.org/wiki/Cuyo_Sayfa).
+* Escribe textos originales en Globasa y [revisa](https://www.reddit.com/r/Globasa/comments/1qqlq7y/proofreading/) tus propios textos.
+* Traduce textos y revisa tus propias traducciones.
+* Crea [videos de YouTube](https://www.youtube.com/results?search_query=globasa) en Globasa.
+* Revisa la traducción del sitio web de Globasa a tu idioma.
+
+_Ayuda a financiar los gastos de bolsillo y los proyectos a través de:_
+
+* [PayPal](https://www.paypal.com/paypalme/globayen)
