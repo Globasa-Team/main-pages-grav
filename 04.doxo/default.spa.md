@@ -1,5 +1,5 @@
 ---
 title: Leer
-redirect: 'https://doxo.globasa.net/spa'
+redirect: 'https://doxo.globasa.net/'
 ---
 

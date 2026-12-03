@@ -1,5 +1,5 @@
 ---
 title: Legi
-redirect: 'https://doxo.globasa.net/epo'
+redirect: 'https://doxo.globasa.net/'
 ---
 

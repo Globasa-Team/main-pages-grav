@@ -1,5 +1,5 @@
 ---
 title: Read
-redirect: 'https://doxo.globasa.net/eng'
+redirect: 'https://doxo.globasa.net/'
 ---
 
