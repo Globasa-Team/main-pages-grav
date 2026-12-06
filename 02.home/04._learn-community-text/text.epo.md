@@ -39,7 +39,7 @@ Aliĝu al ni por fari demandojn, konektiĝi kun la komunumo, kaj ekuzi Globason!
 
 #### Evoluo
 
-Post eksperimenta kaj evoluiga etapo de du jaroj, Globaso estis publikigita la 26-an de julio 2019 kun kompleta kerna gramatiko kaj 1000 radikvortoj, preta por praktika uzo. De tiam, Globaso spertis pluan [evoluon](https://www.globasa.net/epo/max/alogi-ji-lilalogi) kun la helpo kaj kunlaboro de la helplingva komunumo, sed cetere restis [relative stabila](https://www.reddit.com/r/Globasa/comments/qskclh/globasas_stability_comparison_of_original_globasa/) kaj fidela al sia vizio. Kun pli ol 9500 vortaraj enskriboj entute, [kurso por komencantoj](https://xwexi.globasa.net/epo/darsu) kaj abunda legomaterialo, Globaso nuntempe troviĝas en [Fazo 6](https://www.reddit.com/r/Globasa/comments/15a8861/fase_6/) de sia evoluiga kaj kreska etapo.
+Post eksperimenta kaj evoluiga etapo de du jaroj, Globaso estis publikigita la 26-an de julio 2019 kun kompleta kerna gramatiko kaj 1000 radikvortoj, preta por praktika uzo. De tiam, Globaso spertis pluan [evoluon](https://www.globasa.net/epo/max/alogi-ji-lilalogi) kun la helpo kaj kunlaboro de la helplingva komunumo, sed cetere restis [relative stabila](https://www.reddit.com/r/Globasa/comments/qskclh/globasas_stability_comparison_of_original_globasa/) kaj fidela al sia vizio. Kun pli ol 10 000 vortaraj enskriboj entute, [kurso por komencantoj](https://xwexi.globasa.net/epo/darsu) kaj abunda legomaterialo, Globaso nuntempe troviĝas en [Fazo 6](https://www.reddit.com/r/Globasa/comments/15a8861/fase_6/) de sia evoluiga kaj kreska etapo.
 
 Retejaj paĝoj rilataj al la evoluo de Globaso:
 
